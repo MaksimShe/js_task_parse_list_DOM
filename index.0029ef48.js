@@ -1,0 +1,2 @@
+!function(e){e.sort((e,t)=>t.salary-e.salary);let t=document.querySelector("ul");t.innerHTML="",e.forEach(e=>{let a=document.createElement("li");a.textContent=e.name,a.dataset.position=e.position,a.dataset.salary=`$${e.salary}`,a.dataset.age=e.age,t.appendChild(a)})}([...document.querySelectorAll("li")].map(e=>({name:e.textContent.trim(),position:e.dataset.position,salary:Number(e.dataset.salary.replace(/[$,]/g,"")),age:Number(e.dataset.age)})));
+//# sourceMappingURL=index.0029ef48.js.map
